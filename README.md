@@ -1,3 +1,10 @@
+
+
+
+https://github.com/user-attachments/assets/9914a4a0-b782-4dfc-abbe-137b1afa0449
+
+
+
 ## Únete a la conversación
 
 [![Discussions](https://img.shields.io/badge/Discussions-Únete-blue?logo=github)](https://github.com/djklmr2025/djklmr2025/discussions)
